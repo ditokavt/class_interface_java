@@ -1,0 +1,520 @@
+INFO	2025-04-05 13:58:18,601	0	Main	[main]	sheikvanet A ricxvi: 
+INFO	2025-04-05 13:58:21,480	2879	Main	[main]	sheikvanet B ricxvi: 
+INFO	2025-04-05 13:58:22,487	3886	Main	[main]	A^2 : 25B^2 :36
+INFO	2025-04-05 13:58:40,615	0	Main	[main]	sheikvanet A ricxvi: 
+INFO	2025-04-05 13:58:42,205	1590	Main	[main]	sheikvanet B ricxvi: 
+INFO	2025-04-05 13:58:42,615	2000	Main	[main]	A^2 : 25 B^2 :36
+INFO	2025-04-05 13:58:59,751	0	Main	[main]	sheikvanet A ricxvi: 
+INFO	2025-04-05 13:59:02,351	2600	Main	[main]	sheikvanet B ricxvi: 
+INFO	2025-04-05 13:59:02,862	3111	Main	[main]	A^2 : 25
+ B^2 :36
+INFO	2025-04-05 13:59:08,780	0	Main	[main]	sheikvanet A ricxvi: 
+INFO	2025-04-05 13:59:11,272	2492	Main	[main]	sheikvanet B ricxvi: 
+INFO	2025-04-05 13:59:11,891	3111	Main	[main]	A^2 : 25
+B^2 :36
+INFO	2025-04-05 14:13:30,037	0	Main	[main]	sheikvanet A ricxvi: 
+INFO	2025-04-05 14:13:32,764	2727	Main	[main]	sheikvanet B ricxvi: 
+INFO	2025-04-05 14:13:33,266	3229	Main	[main]	A^2 : 25
+B^2 : 25
+INFO	2025-04-05 14:13:36,362	0	Main	[main]	sheikvanet A ricxvi: 
+INFO	2025-04-05 14:13:37,604	1242	Main	[main]	sheikvanet B ricxvi: 
+ERROR	2025-04-05 14:13:41,457	5095	Main	[main]	error while inout two numbers java.util.InputMismatchException
+INFO	2025-04-05 14:15:41,269	0	Main	[main]	sheikvanet A ricxvi: 
+INFO	2025-04-05 14:15:50,554	9285	Main	[main]	sheikvanet B ricxvi: 
+INFO	2025-04-05 14:15:50,977	9708	Main	[main]	a/b = 0
+INFO	2025-04-05 14:15:54,080	0	Main	[main]	sheikvanet A ricxvi: 
+INFO	2025-04-05 14:15:55,394	1314	Main	[main]	sheikvanet B ricxvi: 
+INFO	2025-04-05 14:17:33,566	0	Main	[main]	sheikvanet A ricxvi: 
+INFO	2025-04-05 14:17:35,426	1860	Main	[main]	sheikvanet B ricxvi: 
+INFO	2025-04-05 14:17:35,738	2172	Main	[main]	gamkofi aris 0
+INFO	2025-04-05 14:17:35,738	2172	Main	[main]	a/b = 0
+INFO	2025-04-05 14:17:57,509	0	Main	[main]	sheikvanet A ricxvi: 
+INFO	2025-04-05 14:18:01,095	3586	Main	[main]	sheikvanet B ricxvi: 
+INFO	2025-04-05 14:18:01,456	3947	Main	[main]	gamkofi aris 0
+INFO	2025-04-05 14:39:44,777	0	Main	[main]	sheikvanet tqveni asaki: 
+INFO	2025-04-05 14:39:46,557	1780	Main	[main]	programa dasrulda
+INFO	2025-04-05 14:39:49,938	0	Main	[main]	sheikvanet tqveni asaki: 
+ERROR	2025-04-05 14:39:51,061	1123	Main	[main]	error while inputing age java.lang.NumberFormatException: For input string: "s"
+INFO	2025-04-05 14:39:51,062	1124	Main	[main]	programa dasrulda
+INFO	2025-04-06 11:50:10,812	0	Main	[main]	127
+INFO	2025-04-06 11:50:10,814	2	Main	[main]	103
+INFO	2025-04-06 11:50:10,814	2	Main	[main]	109
+INFO	2025-04-06 11:50:10,814	2	Main	[main]	141
+INFO	2025-04-06 11:50:10,814	2	Main	[main]	94
+INFO	2025-04-06 11:50:10,814	2	Main	[main]	118
+INFO	2025-04-06 11:50:10,814	2	Main	[main]	94
+INFO	2025-04-06 11:50:10,814	2	Main	[main]	118
+INFO	2025-04-06 11:50:10,814	2	Main	[main]	121
+INFO	2025-04-06 11:50:10,814	2	Main	[main]	119
+INFO	2025-04-06 11:54:05,432	0	Main	[main]	100
+INFO	2025-04-06 11:54:05,433	1	Main	[main]	130
+INFO	2025-04-06 11:54:05,433	1	Main	[main]	83
+INFO	2025-04-06 11:54:05,433	1	Main	[main]	91
+INFO	2025-04-06 11:54:05,433	1	Main	[main]	100
+INFO	2025-04-06 11:54:05,433	1	Main	[main]	130
+INFO	2025-04-06 11:54:05,433	1	Main	[main]	71
+INFO	2025-04-06 11:54:05,433	1	Main	[main]	128
+INFO	2025-04-06 11:54:05,433	1	Main	[main]	123
+INFO	2025-04-06 11:54:05,433	1	Main	[main]	105
+INFO	2025-04-12 13:35:39,364	0	Main	[main]	11
+INFO	2025-04-12 13:37:15,769	0	Main	[main]	hello world
+INFO	2025-04-12 13:42:53,525	0	Main	[main]	emali Tkemali Hemali
+INFO	2025-04-12 13:43:07,124	0	Main	[main]	emali Tkemali Hemali
+INFO	2025-04-12 13:43:16,633	0	Main	[main]	J
+INFO	2025-04-12 13:47:28,996	0	Main	[main]	mesame
+INFO	2025-04-12 13:49:45,585	0	Main	[main]	Jemali
+INFO	2025-04-12 13:50:16,551	0	Main	[main]	apple
+INFO	2025-04-12 13:50:16,551	0	Main	[main]	banana
+INFO	2025-04-12 13:50:16,552	1	Main	[main]	orange
+INFO	2025-04-12 13:54:44,869	0	Main	[main]	e
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	ge
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	nge
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	ange
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	range
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	orange
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	 orange
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	a orange
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	na orange
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	ana orange
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	nana orange
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	anana orange
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	banana orange
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	 banana orange
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	e banana orange
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	le banana orange
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	ple banana orange
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	pple banana orange
+INFO	2025-04-12 13:54:44,870	1	Main	[main]	apple banana orange
+INFO	2025-04-12 13:55:13,133	0	Main	[main]	e
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	eg
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egn
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egna
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnar
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnaro
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnaro 
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnaro a
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnaro an
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnaro ana
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnaro anan
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnaro anana
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnaro ananab
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnaro ananab 
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnaro ananab e
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnaro ananab el
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnaro ananab elp
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnaro ananab elpp
+INFO	2025-04-12 13:55:13,134	1	Main	[main]	egnaro ananab elppa
+INFO	2025-04-12 13:55:29,945	0	Main	[main]	egnaro ananab elppa
+INFO	2025-04-12 13:56:20,351	0	Main	[main]	APPLE BANANA ORANGE
+INFO	2025-04-12 13:57:08,377	0	Main	[main]	apple banana orange
+INFO	2025-04-12 13:58:37,380	0	Main	[main]	6
+INFO	2025-04-12 14:00:25,348	0	Main	[main]	this is a text
+INFO	2025-04-12 14:01:26,963	0	Main	[main]	this is - text - b c - b c
+INFO	2025-04-12 14:01:39,893	0	Main	[main]	this is - text -bc -bc
+INFO	2025-04-12 14:08:55,674	0	Main	[main]	20
+INFO	2025-04-12 14:09:32,389	0	Main	[main]	20
+INFO	2025-04-12 14:09:32,389	0	Main	[main]	5
+INFO	2025-04-12 14:14:41,932	0	Main	[main]	20
+INFO	2025-04-12 14:14:41,933	1	Main	[main]	5
+INFO	2025-04-12 14:14:41,933	1	Main	[main]	{nika=26, vaja=21, nuca=-20, giorgi=17, merabi=31}
+INFO	2025-04-12 14:17:15,821	0	Main	[main]	20
+INFO	2025-04-12 14:17:15,822	1	Main	[main]	5
+INFO	2025-04-12 14:17:15,822	1	Main	[main]	{nika=26, vaja=21, nuca=-20, giorgi=17, merabi=31}
+INFO	2025-04-12 14:17:15,822	1	Main	[main]	nuca
+INFO	2025-04-12 14:18:23,235	0	Main	[main]	20
+INFO	2025-04-12 14:18:23,235	0	Main	[main]	5
+INFO	2025-04-12 14:18:23,235	0	Main	[main]	{nika=26, vaja=21, nuca=-20, giorgi=17, merabi=31}
+INFO	2025-04-12 14:18:23,235	0	Main	[main]	nuca
+INFO	2025-04-12 14:18:56,670	0	Main	[main]	20
+INFO	2025-04-12 14:18:56,670	0	Main	[main]	5
+INFO	2025-04-12 14:18:56,670	0	Main	[main]	{nika=26, vaja=21, nuca=-20, giorgi=17, merabi=31}
+INFO	2025-04-12 14:18:56,670	0	Main	[main]	nuca
+INFO	2025-04-12 14:18:56,670	0	Main	[main]	{nika=26, vaja=21, giorgi=17, merabi=31}
+INFO	2025-04-12 14:19:11,326	0	Main	[main]	20
+INFO	2025-04-12 14:19:11,326	0	Main	[main]	5
+INFO	2025-04-12 14:19:11,326	0	Main	[main]	{nika=26, vaja=21, nuca=-20, giorgi=17, merabi=31}
+INFO	2025-04-12 14:19:11,327	1	Main	[main]	nuca
+INFO	2025-04-12 14:19:34,108	0	Main	[main]	20
+INFO	2025-04-12 14:19:34,109	1	Main	[main]	5
+INFO	2025-04-12 14:19:34,109	1	Main	[main]	{nika=26, vaja=21, nuca=-20, giorgi=17, merabi=31}
+INFO	2025-04-12 14:19:34,109	1	Main	[main]	nuca
+INFO	2025-04-12 14:28:17,929	0	Main	[main]	20
+INFO	2025-04-12 14:28:17,929	0	Main	[main]	5
+INFO	2025-04-12 14:28:17,930	1	Main	[main]	{nika=26, vaja=21, nuca=-20, giorgi=17, merabi=31}
+INFO	2025-04-12 14:28:17,930	1	Main	[main]	nuca
+INFO	2025-04-12 14:30:04,303	0	Main	[main]	20
+INFO	2025-04-12 14:30:04,303	0	Main	[main]	5
+INFO	2025-04-12 14:30:04,304	1	Main	[main]	{nika=26, vaja=21, nuca=-20, giorgi=17, merabi=31}
+INFO	2025-04-12 14:30:04,304	1	Main	[main]	nuca
+INFO	2025-04-12 14:34:29,844	0	Main	[main]	20
+INFO	2025-04-12 14:34:29,845	1	Main	[main]	5
+INFO	2025-04-12 14:34:29,845	1	Main	[main]	{nika=26, vaja=21, nuca=-20, giorgi=17, merabi=31}
+INFO	2025-04-12 14:34:29,845	1	Main	[main]	nuca
+INFO	2025-04-12 14:34:29,845	1	Main	[main]	{nika=26, vaja=21, giorgi=17, merabi=31}
+INFO	2025-05-24 14:09:49,354	1	Main	[main]	Harper
+INFO	2025-05-24 14:09:49,354	1	Main	[main]	Lee
+INFO	2025-05-24 14:09:49,354	1	Main	[main]	alabama
+INFO	2025-05-24 14:09:49,354	1	Main	[main]	1926
+INFO	2025-05-24 14:09:49,354	1	Main	[main]	Book@6f496d9f
+INFO	2025-05-24 14:09:49,354	1	Main	[main]	nu moklav japaras
+INFO	2025-05-24 14:09:49,354	1	Main	[main]	sulakauri
+INFO	2025-05-24 14:09:49,354	1	Main	[main]	1960
+INFO	2025-05-24 14:09:49,354	1	Main	[main]	296
+INFO	2025-05-24 14:09:49,354	1	Main	[main]	ROMANCE
+INFO	2025-05-24 14:10:28,061	0	Main	[main]	Harper
+INFO	2025-05-24 14:10:28,062	1	Main	[main]	Lee
+INFO	2025-05-24 14:10:28,062	1	Main	[main]	alabama
+INFO	2025-05-24 14:10:28,062	1	Main	[main]	1926
+INFO	2025-05-24 14:10:28,062	1	Main	[main]	
+INFO	2025-05-24 14:10:37,673	0	Main	[main]	Harper
+INFO	2025-05-24 14:10:37,674	1	Main	[main]	Lee
+INFO	2025-05-24 14:10:37,674	1	Main	[main]	alabama
+INFO	2025-05-24 14:10:37,674	1	Main	[main]	1926
+INFO	2025-05-24 14:10:37,674	1	Main	[main]	Book@6f496d9f
+INFO	2025-05-24 14:10:37,674	1	Main	[main]	nu moklav japaras
+INFO	2025-05-24 14:10:37,674	1	Main	[main]	sulakauri
+INFO	2025-05-24 14:10:37,674	1	Main	[main]	1960
+INFO	2025-05-24 14:10:37,674	1	Main	[main]	296
+INFO	2025-05-24 14:10:37,674	1	Main	[main]	ROMANCE
+INFO	2025-05-24 14:10:49,538	0	Main	[main]	Harper
+INFO	2025-05-24 14:10:49,539	1	Main	[main]	Lee
+INFO	2025-05-24 14:10:49,539	1	Main	[main]	alabama
+INFO	2025-05-24 14:10:49,539	1	Main	[main]	1926
+INFO	2025-05-24 14:10:49,539	1	Main	[main]	nu moklav japaras
+INFO	2025-05-24 14:10:49,539	1	Main	[main]	sulakauri
+INFO	2025-05-24 14:10:49,539	1	Main	[main]	1960
+INFO	2025-05-24 14:10:49,539	1	Main	[main]	296
+INFO	2025-05-24 14:10:49,539	1	Main	[main]	ROMANCE
+INFO	2025-05-24 14:15:51,550	0	Main	[main]	Harper
+INFO	2025-05-24 14:15:51,551	1	Main	[main]	Lee
+INFO	2025-05-24 14:15:51,551	1	Main	[main]	alabama
+INFO	2025-05-24 14:15:51,551	1	Main	[main]	1926
+INFO	2025-05-24 14:15:51,551	1	Main	[main]	nu moklav japaras
+INFO	2025-05-24 14:15:51,551	1	Main	[main]	sulakauri
+INFO	2025-05-24 14:15:51,551	1	Main	[main]	1960
+INFO	2025-05-24 14:15:51,551	1	Main	[main]	296
+INFO	2025-05-24 14:15:51,551	1	Main	[main]	ROMANCE
+INFO	2025-05-24 14:15:51,551	1	Main	[main]	21
+INFO	2025-05-24 14:15:56,753	0	Main	[main]	Harper
+INFO	2025-05-24 14:15:56,753	0	Main	[main]	Lee
+INFO	2025-05-24 14:15:56,753	0	Main	[main]	alabama
+INFO	2025-05-24 14:15:56,753	0	Main	[main]	1926
+INFO	2025-05-24 14:15:56,754	1	Main	[main]	nu moklav japaras
+INFO	2025-05-24 14:15:56,754	1	Main	[main]	sulakauri
+INFO	2025-05-24 14:15:56,754	1	Main	[main]	1960
+INFO	2025-05-24 14:15:56,754	1	Main	[main]	296
+INFO	2025-05-24 14:15:56,754	1	Main	[main]	ROMANCE
+INFO	2025-05-24 14:15:56,754	1	Main	[main]	21
+INFO	2025-05-24 14:17:06,422	0	Main	[main]	Harper
+INFO	2025-05-24 14:17:06,423	1	Main	[main]	Lee
+INFO	2025-05-24 14:17:06,423	1	Main	[main]	alabama
+INFO	2025-05-24 14:17:06,423	1	Main	[main]	1926
+INFO	2025-05-24 14:17:06,423	1	Main	[main]	nu moklav japaras
+INFO	2025-05-24 14:17:06,423	1	Main	[main]	sulakauri
+INFO	2025-05-24 14:17:06,423	1	Main	[main]	1960
+INFO	2025-05-24 14:17:06,423	1	Main	[main]	296
+INFO	2025-05-24 14:17:06,423	1	Main	[main]	ROMANCE
+INFO	2025-05-24 14:17:06,423	1	Main	[main]	22
+INFO	2025-05-24 14:17:18,258	0	Main	[main]	Harper
+INFO	2025-05-24 14:17:18,258	0	Main	[main]	Lee
+INFO	2025-05-24 14:17:18,258	0	Main	[main]	alabama
+INFO	2025-05-24 14:17:18,258	0	Main	[main]	1926
+INFO	2025-05-24 14:17:18,259	1	Main	[main]	nu moklav japaras
+INFO	2025-05-24 14:17:18,259	1	Main	[main]	sulakauri
+INFO	2025-05-24 14:17:18,259	1	Main	[main]	1960
+INFO	2025-05-24 14:17:18,259	1	Main	[main]	296
+INFO	2025-05-24 14:17:18,259	1	Main	[main]	ROMANCE
+INFO	2025-05-24 14:17:18,259	1	Main	[main]	21
+INFO	2025-05-24 14:17:20,431	0	Main	[main]	Harper
+INFO	2025-05-24 14:17:20,432	1	Main	[main]	Lee
+INFO	2025-05-24 14:17:20,432	1	Main	[main]	alabama
+INFO	2025-05-24 14:17:20,432	1	Main	[main]	1926
+INFO	2025-05-24 14:17:20,432	1	Main	[main]	nu moklav japaras
+INFO	2025-05-24 14:17:20,432	1	Main	[main]	sulakauri
+INFO	2025-05-24 14:17:20,432	1	Main	[main]	1960
+INFO	2025-05-24 14:17:20,432	1	Main	[main]	296
+INFO	2025-05-24 14:17:20,432	1	Main	[main]	ROMANCE
+INFO	2025-05-24 14:17:20,432	1	Main	[main]	21
+INFO	2025-05-24 14:17:54,762	0	Main	[main]	Harper
+INFO	2025-05-24 14:17:54,763	1	Main	[main]	Lee
+INFO	2025-05-24 14:17:54,763	1	Main	[main]	alabama
+INFO	2025-05-24 14:17:54,763	1	Main	[main]	1926
+INFO	2025-05-24 14:17:54,763	1	Main	[main]	nu moklav japaras
+INFO	2025-05-24 14:17:54,763	1	Main	[main]	sulakauri
+INFO	2025-05-24 14:17:54,763	1	Main	[main]	1960
+INFO	2025-05-24 14:17:54,763	1	Main	[main]	296
+INFO	2025-05-24 14:17:54,763	1	Main	[main]	ROMANCE
+INFO	2025-05-24 14:17:54,763	1	Main	[main]	21
+INFO	2025-05-24 14:17:56,315	0	Main	[main]	Harper
+INFO	2025-05-24 14:17:56,315	0	Main	[main]	Lee
+INFO	2025-05-24 14:17:56,315	0	Main	[main]	alabama
+INFO	2025-05-24 14:17:56,315	0	Main	[main]	1926
+INFO	2025-05-24 14:17:56,315	0	Main	[main]	nu moklav japaras
+INFO	2025-05-24 14:17:56,315	0	Main	[main]	sulakauri
+INFO	2025-05-24 14:17:56,315	0	Main	[main]	1960
+INFO	2025-05-24 14:17:56,315	0	Main	[main]	296
+INFO	2025-05-24 14:17:56,315	0	Main	[main]	ROMANCE
+INFO	2025-05-24 14:17:56,315	0	Main	[main]	21
+INFO	2025-05-24 14:17:59,273	0	Main	[main]	Harper
+INFO	2025-05-24 14:17:59,273	0	Main	[main]	Lee
+INFO	2025-05-24 14:17:59,273	0	Main	[main]	alabama
+INFO	2025-05-24 14:17:59,273	0	Main	[main]	1926
+INFO	2025-05-24 14:17:59,273	0	Main	[main]	nu moklav japaras
+INFO	2025-05-24 14:17:59,273	0	Main	[main]	sulakauri
+INFO	2025-05-24 14:17:59,273	0	Main	[main]	1960
+INFO	2025-05-24 14:17:59,273	0	Main	[main]	296
+INFO	2025-05-24 14:17:59,273	0	Main	[main]	ROMANCE
+INFO	2025-05-24 14:17:59,273	0	Main	[main]	21
+INFO	2025-05-24 14:18:00,608	0	Main	[main]	Harper
+INFO	2025-05-24 14:18:00,608	0	Main	[main]	Lee
+INFO	2025-05-24 14:18:00,608	0	Main	[main]	alabama
+INFO	2025-05-24 14:18:00,608	0	Main	[main]	1926
+INFO	2025-05-24 14:18:00,608	0	Main	[main]	nu moklav japaras
+INFO	2025-05-24 14:18:00,609	1	Main	[main]	sulakauri
+INFO	2025-05-24 14:18:00,609	1	Main	[main]	1960
+INFO	2025-05-24 14:18:00,609	1	Main	[main]	296
+INFO	2025-05-24 14:18:00,609	1	Main	[main]	ROMANCE
+INFO	2025-05-24 14:18:00,609	1	Main	[main]	21
+INFO	2025-05-24 14:18:35,090	0	Main	[main]	Harper
+INFO	2025-05-24 14:18:35,091	1	Main	[main]	Lee
+INFO	2025-05-24 14:18:35,091	1	Main	[main]	alabama
+INFO	2025-05-24 14:18:35,091	1	Main	[main]	1926
+INFO	2025-05-24 14:18:35,091	1	Main	[main]	nu moklav japaras
+INFO	2025-05-24 14:18:35,091	1	Main	[main]	sulakauri
+INFO	2025-05-24 14:18:35,091	1	Main	[main]	1960
+INFO	2025-05-24 14:18:35,091	1	Main	[main]	296
+INFO	2025-05-24 14:18:35,091	1	Main	[main]	ROMANCE
+INFO	2025-05-24 14:18:35,091	1	Main	[main]	16
+INFO	2025-05-24 14:21:17,473	0	Main	[main]	15
+INFO	2025-05-24 14:21:17,473	0	Main	[main]	15
+INFO	2025-05-24 14:21:17,473	0	Main	[main]	15
+INFO	2025-05-24 14:21:17,473	0	Main	[main]	15
+INFO	2025-05-24 14:21:17,473	0	Main	[main]	15
+INFO	2025-05-24 14:21:17,473	0	Main	[main]	15
+INFO	2025-05-24 14:21:17,473	0	Main	[main]	15
+INFO	2025-05-24 14:21:17,473	0	Main	[main]	15
+INFO	2025-05-24 14:21:17,473	0	Main	[main]	15
+INFO	2025-05-24 14:21:17,473	0	Main	[main]	15
+INFO	2025-05-24 14:21:17,473	0	Main	[main]	15
+INFO	2025-05-24 14:21:17,473	0	Main	[main]	15
+INFO	2025-05-24 14:21:17,473	0	Main	[main]	15
+INFO	2025-05-24 14:21:17,474	1	Main	[main]	15
+INFO	2025-05-24 14:21:17,474	1	Main	[main]	15
+INFO	2025-05-24 14:21:17,474	1	Main	[main]	15
+INFO	2025-05-24 14:21:26,817	0	Main	[main]	15
+INFO	2025-05-24 14:21:44,879	0	Main	[main]	16
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	0
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	1
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	2
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	3
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	4
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	5
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	6
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	7
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	8
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	9
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	10
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	11
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	12
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	13
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	14
+INFO	2025-05-24 14:21:44,880	1	Main	[main]	15
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	16
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	0
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	1
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	2
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	3
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	4
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	5
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	6
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	7
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	8
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	9
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	10
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	11
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	12
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	13
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	14
+INFO	2025-05-24 14:21:58,801	0	Main	[main]	15
+INFO	2025-05-24 14:22:52,209	0	Main	[main]	17
+INFO	2025-05-24 14:22:52,210	1	Main	[main]	71
+INFO	2025-05-24 14:24:39,614	0	Main	[main]	15
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:39,615	1	Main	[main]	68
+INFO	2025-05-24 14:24:58,993	0	Main	[main]	15
+INFO	2025-05-24 14:26:05,833	0	Main	[main]	16
+INFO	2025-05-24 14:26:41,051	0	Main	[main]	18
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:26:41,052	1	Main	[main]	78
+INFO	2025-05-24 14:27:46,464	0	Main	[main]	15
+INFO	2025-05-24 14:27:46,464	0	Main	[main]	22
+INFO	2025-05-24 14:27:46,464	0	Main	[main]	62
+INFO	2025-05-24 14:27:46,464	0	Main	[main]	23
+INFO	2025-05-24 14:27:46,464	0	Main	[main]	84
+INFO	2025-05-24 14:27:46,464	0	Main	[main]	58
+INFO	2025-05-24 14:27:46,464	0	Main	[main]	84
+INFO	2025-05-24 14:27:46,464	0	Main	[main]	11
+INFO	2025-05-24 14:27:46,465	1	Main	[main]	71
+INFO	2025-05-24 14:27:46,465	1	Main	[main]	33
+INFO	2025-05-24 14:27:46,465	1	Main	[main]	68
+INFO	2025-05-24 14:27:46,465	1	Main	[main]	4
+INFO	2025-05-24 14:27:46,465	1	Main	[main]	35
+INFO	2025-05-24 14:27:46,465	1	Main	[main]	74
+INFO	2025-05-24 14:27:46,465	1	Main	[main]	51
+INFO	2025-05-24 14:27:46,465	1	Main	[main]	57
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	20
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	39
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	60
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	17
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	21
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	2
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	7
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	19
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	88
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	7
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	46
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	27
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	53
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	87
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	23
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	45
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	32
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	25
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	34
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	60
+INFO	2025-05-24 14:28:16,890	0	Main	[main]	63
+INFO	2025-05-24 14:28:25,592	0	Main	[main]	18
+INFO	2025-05-24 14:31:31,584	0	Main	[main]	17
+INFO	2025-05-24 14:31:31,584	0	Main	[main]	6
+INFO	2025-05-24 14:31:31,584	0	Main	[main]	11
+INFO	2025-05-24 14:31:31,584	0	Main	[main]	11
+INFO	2025-05-24 14:31:31,584	0	Main	[main]	50
+INFO	2025-05-24 14:31:31,584	0	Main	[main]	51
+INFO	2025-05-24 14:31:31,584	0	Main	[main]	7
+INFO	2025-05-24 14:31:31,584	0	Main	[main]	75
+INFO	2025-05-24 14:31:31,584	0	Main	[main]	45
+INFO	2025-05-24 14:31:31,584	0	Main	[main]	59
+INFO	2025-05-24 14:31:31,585	1	Main	[main]	36
+INFO	2025-05-24 14:31:31,585	1	Main	[main]	45
+INFO	2025-05-24 14:31:31,585	1	Main	[main]	68
+INFO	2025-05-24 14:31:31,585	1	Main	[main]	16
+INFO	2025-05-24 14:31:31,585	1	Main	[main]	57
+INFO	2025-05-24 14:31:31,585	1	Main	[main]	49
+INFO	2025-05-24 14:31:31,585	1	Main	[main]	68
+INFO	2025-05-24 14:31:31,585	1	Main	[main]	14
+INFO	2025-05-24 14:31:31,585	1	Main	[main]	67
+INFO	2025-05-24 14:31:31,585	1	Main	[main]	25
+INFO	2025-05-24 14:31:46,570	0	Main	[main]	15
+INFO	2025-05-24 14:31:46,570	0	Main	[main]	6
+INFO	2025-05-24 14:31:46,570	0	Main	[main]	9
+INFO	2025-05-24 14:31:46,570	0	Main	[main]	=============================
+INFO	2025-05-24 14:31:46,570	0	Main	[main]	9
+INFO	2025-05-24 14:31:46,570	0	Main	[main]	4
+INFO	2025-05-24 14:31:46,570	0	Main	[main]	56
+INFO	2025-05-24 14:31:46,570	0	Main	[main]	64
+INFO	2025-05-24 14:31:46,570	0	Main	[main]	55
+INFO	2025-05-24 14:31:46,570	0	Main	[main]	25
+INFO	2025-05-24 14:31:46,570	0	Main	[main]	67
+INFO	2025-05-24 14:31:46,571	1	Main	[main]	79
+INFO	2025-05-24 14:31:46,571	1	Main	[main]	51
+INFO	2025-05-24 14:31:46,571	1	Main	[main]	18
+INFO	2025-05-24 14:31:46,571	1	Main	[main]	74
+INFO	2025-05-24 14:31:46,571	1	Main	[main]	70
+INFO	2025-05-24 14:31:46,571	1	Main	[main]	75
+INFO	2025-05-24 14:31:46,571	1	Main	[main]	65
+INFO	2025-05-24 14:31:46,571	1	Main	[main]	67
+INFO	2025-05-24 14:33:32,038	0	Main	[main]	19
+INFO	2025-05-24 14:33:32,038	0	Main	[main]	11
+INFO	2025-05-24 14:33:32,038	0	Main	[main]	8
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	=============================
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	34
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	49
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	77
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	6
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	46
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	44
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	5
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	22
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	44
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	87
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	38
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	12
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	37
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	64
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	20
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	19
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	40
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	81
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	45
+INFO	2025-05-24 14:33:32,039	1	Main	[main]	=============================
+INFO	2025-05-24 14:34:22,806	0	Main	[main]	17
+INFO	2025-05-24 14:34:22,806	0	Main	[main]	11
+INFO	2025-05-24 14:34:22,806	0	Main	[main]	6
+INFO	2025-05-24 14:34:22,806	0	Main	[main]	=============================
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	81
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	73
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	41
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	29
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	62
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	82
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	84
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	12
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	2
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	31
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	42
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	68
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	16
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	10
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	86
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	8
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	79
+INFO	2025-05-24 14:34:22,807	1	Main	[main]	=============================
+INFO	2025-05-31 13:48:57,540	0	Main	[main]	cicrle are is: 31.4159
+INFO	2025-05-31 13:48:57,540	0	Main	[main]	rectangle are is: 50.0
+INFO	2025-05-31 13:48:57,540	0	Main	[main]	cylinder are is: 1005.3087999999999
+INFO	2025-05-31 13:48:57,540	0	Main	[main]	cone are is: 365.99035670760827
+INFO	2025-05-31 13:52:56,579	0	Main	[main]	cicrle are is: 31.4159
+INFO	2025-05-31 13:52:56,579	0	Main	[main]	rectangle are is: 50.0
+INFO	2025-05-31 13:52:56,579	0	Main	[main]	cylinder are is: 1005.3087999999999
+INFO	2025-05-31 13:52:56,579	0	Main	[main]	cone are is: 365.99035670760827
+INFO	2025-05-31 13:52:56,579	0	Main	[main]	dog says: waf waf
+INFO	2025-05-31 13:52:56,579	0	Main	[main]	cat says: meow meow
+INFO	2025-05-31 13:59:51,746	0	Main	[main]	cicrle are is: 31.4159
+INFO	2025-05-31 13:59:51,746	0	Main	[main]	rectangle are is: 50.0
+INFO	2025-05-31 13:59:51,746	0	Main	[main]	cylinder are is: 1005.3087999999999
+INFO	2025-05-31 13:59:51,746	0	Main	[main]	cone are is: 365.99035670760827
+INFO	2025-05-31 13:59:51,746	0	Main	[main]	dog says: waf waf
+INFO	2025-05-31 13:59:51,746	0	Main	[main]	cat says: meow meow
+INFO	2025-05-31 13:59:51,746	0	Main	[main]	sum is: 30
+INFO	2025-05-31 13:59:51,746	0	Main	[main]	Difference is: 38
+INFO	2025-05-31 13:59:51,746	0	Main	[main]	divide is: 0.0
+INFO	2025-05-31 13:59:51,746	0	Main	[main]	multipy is: 200
